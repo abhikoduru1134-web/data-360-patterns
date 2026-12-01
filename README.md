@@ -1,5 +1,7 @@
 # Data 360 Patterns
 
+![Data Cloud](https://img.shields.io/badge/Data%20Cloud-00A1E0?logo=salesforce&logoColor=white) ![Data 360](https://img.shields.io/badge/Data%20360-0176D3) ![SQL](https://img.shields.io/badge/SQL-336791)
+
 Notes and sample queries for Data Cloud (Data 360): data streams, transformations, identity resolution, calculated insights, and zero-copy federation. Table and field names are examples (`ssot__*`) — adapt them to your org.
 
 ## Problem
@@ -14,6 +16,16 @@ Sources (CRM + external, batch + real-time)
   → Calculated Insights (aggregate metrics + segmentation attributes)
   → Activation / Analytics (segments, CRMA, Agentforce grounding)
 Zero-copy federation: query external data in place where replication is unnecessary.
+```
+
+```mermaid
+flowchart TD
+    A[CRM and external sources] --> B[Data Streams]
+    B --> C[Transformations]
+    C --> D[Identity Resolution]
+    D --> E[Unified profile]
+    E --> F[Calculated Insights]
+    F --> G[Segments and activation]
 ```
 
 ## Contents

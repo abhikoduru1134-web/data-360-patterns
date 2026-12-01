@@ -1,4 +1,4 @@
--- ILLUSTRATIVE PATTERN ONLY — synthetic DMO names. Adapt to your org.
+-- ILLUSTRATIVE PATTERN ONLY — example DMO names. Adapt to your org.
 -- Purpose: calculated insight — engagement counts per unified individual (90-day window).
 -- Grain: one row per unified individual. Run on RESOLVED identities only.
 

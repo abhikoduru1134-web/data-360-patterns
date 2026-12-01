@@ -1,4 +1,4 @@
-// ILLUSTRATIVE SOQL PATTERNS — synthetic fields. Adapt to your org.
+// ILLUSTRATIVE SOQL PATTERNS — example fields. Adapt to your org.
 // Purpose: CRM-side queries that commonly feed Data 360 streams / CRMA datasets.
 // Always use bind variables in Apex; these literals are for Query Editor demos only.
 

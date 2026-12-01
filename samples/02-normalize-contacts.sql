@@ -1,4 +1,4 @@
--- ILLUSTRATIVE PATTERN ONLY — synthetic DMO names. Adapt to your org.
+-- ILLUSTRATIVE PATTERN ONLY — example DMO names. Adapt to your org.
 -- Purpose: normalize contact fields BEFORE identity matching.
 -- Rows failing validation should be quarantined with reason codes (not shown).
 

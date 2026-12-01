@@ -1,4 +1,4 @@
--- ILLUSTRATIVE PATTERN ONLY — synthetic DMO names. Adapt to your org.
+-- ILLUSTRATIVE PATTERN ONLY — example DMO names. Adapt to your org.
 -- Purpose: measure identity resolution match rate + sample merges for manual review.
 -- False merges (two people -> one profile) are worse than missed merges. Review samples weekly at launch.
 
